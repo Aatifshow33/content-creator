@@ -1,0 +1,16 @@
+.env
+.env.local
+
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+.cache/
+.claude/
+.next/
+studio/node_modules/
+
+logs/
+
+.DS_Store

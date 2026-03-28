@@ -1,0 +1,62 @@
+:root {
+  --bg: #07111f;
+  --bg-deep: #02060d;
+  --paper: rgba(11, 18, 31, 0.76);
+  --paper-strong: rgba(13, 22, 37, 0.92);
+  --line: rgba(125, 156, 196, 0.16);
+  --line-strong: rgba(148, 181, 222, 0.24);
+  --ink: #ecf3ff;
+  --muted: #8fa4c0;
+  --accent: #8ee7ff;
+  --accent-soft: rgba(142, 231, 255, 0.14);
+  --accent-hot: #9f8bff;
+  --good: #6de5b2;
+  --warn: #f5b36d;
+  --danger: #ff8b96;
+  --shadow: 0 28px 80px rgba(0, 0, 0, 0.34);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  color: var(--ink);
+  font-family: var(--font-body), sans-serif;
+  background:
+    radial-gradient(circle at top left, rgba(142, 231, 255, 0.16), transparent 20%),
+    radial-gradient(circle at 85% 0%, rgba(159, 139, 255, 0.18), transparent 16%),
+    radial-gradient(circle at 50% 100%, rgba(142, 231, 255, 0.07), transparent 22%),
+    linear-gradient(180deg, #091220 0%, var(--bg) 48%, var(--bg-deep) 100%);
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 64px 64px;
+  mask-image: radial-gradient(circle at center, black 32%, transparent 82%);
+  opacity: 0.32;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
