@@ -602,7 +602,7 @@ export function StudioApp() {
 
     window.addEventListener("keydown", onKeyDown);
     return () => window.removeEventListener("keydown", onKeyDown);
-  }, [filteredQueue, queue, selectedSessionId, draftTexts]);
+  });
 
   return (
     <main className={styles.shell}>

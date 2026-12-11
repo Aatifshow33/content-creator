@@ -1,17 +1,17 @@
 import type { Metadata } from "next";
-import { IBM_Plex_Sans, Sora } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 
-const display = Sora({
-  subsets: ["latin"],
+const display = localFont({
+  src: "./fonts/sora-latin.woff2",
   variable: "--font-display",
-  weight: ["400", "500", "600", "700", "800"],
+  weight: "400 800",
 });
 
-const body = IBM_Plex_Sans({
-  subsets: ["latin"],
+const body = localFont({
+  src: "./fonts/ibm-plex-sans-latin.woff2",
   variable: "--font-body",
-  weight: ["400", "500", "600", "700"],
+  weight: "400 700",
 });
 
 export const metadata: Metadata = {
